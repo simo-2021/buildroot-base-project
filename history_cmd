@@ -1,0 +1,5 @@
+git init 
+git remote add buildroot-external https://github.com/cu-ecen-aeld/buildroot-external.git
+git remote add origin git@github.com:simo-2021/buildroot-base-project.git
+git fetch buildroot-external
+git merge buildroot-external/master  
